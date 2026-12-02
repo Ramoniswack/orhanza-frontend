@@ -90,8 +90,8 @@ export function CustomMade({ initialFabric, initialPieces, initialGender = "men"
     <section data-custom-made aria-label="Custom made suit configurator" aria-busy={!ready} className="relative bg-white pt-16 md:grid md:h-dvh md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:grid-rows-[minmax(0,1fr)]">
       <div className="sticky top-16 z-10 h-[44svh] md:relative md:h-full md:min-h-0">
         <Stage fabric={fabric} stage={stage} gender={gender} waistcoat={pieces.waistcoat} jacketStyle={selectedStyle[gender]} reduce={reduce} />
-        <button type="button" onClick={() => setFitAdvisorOpen(true)} className="fixed bottom-20 right-5 z-20 flex w-44 items-center justify-between border-y border-ink/12 py-4 text-left text-[11px] font-medium uppercase tracking-[0.16em] text-ink md:absolute md:bottom-24 md:right-2">
-          <span>{recommendation ? `Starting block · ${recommendation.baseSize}` : "Find your starting block"}</span>
+        <button type="button" onClick={() => setFitAdvisorOpen(true)} className="fixed bottom-20 right-5 z-20 flex w-44 cursor-pointer items-center justify-between border border-ink/25 px-3 py-3 text-left text-[11px] font-medium uppercase tracking-[0.16em] text-ink transition-colors duration-300 hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold md:absolute md:bottom-24 md:right-2">
+          <span>FIND YOUR STARTING BLOCK</span>
           <span aria-hidden>→</span>
         </button>
       </div>
